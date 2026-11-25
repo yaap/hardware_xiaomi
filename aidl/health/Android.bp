@@ -36,7 +36,6 @@ cc_binary {
     init_rc: ["android.hardware.health-service.xiaomi.rc"],
     overrides: [
         "charger",
-        "android.hardware.health-service.qti",
     ],
 }
 
@@ -48,6 +47,5 @@ cc_binary {
     init_rc: ["android.hardware.health-service.xiaomi_recovery.rc"],
     overrides: [
         "charger.recovery",
-        "android.hardware.health-service.qti_recovery",
     ],
 }
